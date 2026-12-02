@@ -1,4 +1,4 @@
-export interface ReturnStructure {
+﻿export interface ReturnStructure {
   basePercent: number;
   maxPercent: number;
   rewardType: 'Direct Cashback' | 'Flights & Hotels' | 'Air Miles' | 'Milestone Vouchers' | 'Reward Points';
@@ -123,7 +123,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Invite Only',
       badgeColor: 'purple',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'HDFC Infinia Member Agreement (Latest Rev)',
       devaluationAlert: 'Monthly SmartBuy bonus points cap revised to 10k/month; ₹50k spend required on lower tier cards, but Infinia retains unlimited lounge.'
     },
@@ -189,7 +189,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Invite Only',
       badgeColor: 'purple',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'Axis Bank Burgundy Terms & Conditions'
     },
     bestFor: 'High Spenders (₹1.5L/mo) Converting Spends to Singapore/Qatar/Air India Miles',
@@ -254,7 +254,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Devalued',
       badgeColor: 'amber',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'Axis Bank Atlas Program Revision',
       devaluationAlert: 'Annual partner miles transfer caps introduced (Tier 1 vs Tier 2 partners).'
     },
@@ -319,7 +319,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'American Express Platinum Travel T&C'
     },
     bestFor: 'Targeted ₹4 Lakhs Annual Spend yielding Taj Stays & Flights',
@@ -373,7 +373,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'American Express India MITC'
     },
     bestFor: 'Monthly Amazon Pay Vouchers (₹20k/mo spend) Delivering >10% Value',
@@ -437,7 +437,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Devalued',
       badgeColor: 'amber',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'SBI Card Terms & Exclusion Revisions',
       devaluationAlert: 'Lounge access removed; utility bill payments now strictly excluded from 5% cashback.'
     },
@@ -493,7 +493,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'HDFC Marriott Co-brand Program Rules'
     },
     bestFor: 'Hotel Stays at St. Regis, Ritz-Carlton, JW Marriott, and Westin',
@@ -545,12 +545,16 @@ export const CREDIT_CARDS: CreditCard[] = [
       baseRate: '1.5% NeuCoins on all retail and RuPay UPI merchant spends (1 NeuCoin = ₹1)',
       accelerated: 'Up to 10% (5% card + 5% NeuPass) across Tata Neu, Air India, Taj Hotels, Croma, 1mg'
     },
-    exclusions: ['Fuel surcharge waiver up to ₹500/month; UPI cashback requires linking to Tata Neu app or BHIM'],
+    exclusions: [
+      'Fuel surcharge waiver up to ₹500/month; UPI cashback requires linking to Tata Neu app or BHIM',
+      'Effective Nov 25, 2026: Automatic NeuCoin credit ended — must manually claim NeuCoins in Tata Neu app (min 100) within 12 months or they expire'
+    ],
     validityStatus: {
-      status: 'Verified Active',
-      badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
-      mitcRef: 'HDFC Bank Tata Neu Agreement'
+      status: 'Devalued',
+      badgeColor: 'amber',
+      lastVerifiedDate: 'Dec 2026',
+      mitcRef: 'HDFC Bank Tata Neu Agreement (Nov 25, 2026 Update)',
+      devaluationAlert: 'Automatic NeuCoin credit ended Nov 25, 2026 — must manually claim via Tata Neu app within 12 months.'
     },
     bestFor: 'High Value RuPay UPI Transactions + Tata Ecosystem (Croma, Air India, BigBasket)',
     cardArt: {
@@ -603,7 +607,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'Axis Bank Co-brand Card Schedule'
     },
     bestFor: 'Huge 25% Cashback on Telecom + 10% on Food Delivery and Utility Bills',
@@ -657,7 +661,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'HDFC Swiggy MITC'
     },
     bestFor: 'Food Delivery, Instamart Groceries, and 5% Online Cashback',
@@ -712,7 +716,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'Yes Bank RuPay UPI Co-brand Guidelines'
     },
     bestFor: 'Daily Scan & Pay UPI Cashback (3% to 5% return)',
@@ -767,7 +771,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'IndusInd Bank MITC / Card Schedule'
     },
     bestFor: 'Free Airport Lounge Access with ₹0 Spend Criteria + Movie Perks',
@@ -821,7 +825,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'Federal Bank & Scapia MITC'
     },
     bestFor: '0% Forex Markup + Instant Dynamic Lounge Pass via Travel',
@@ -874,7 +878,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'ICICI Bank Co-brand Terms'
     },
     bestFor: 'Uncapped No-Nonsense 5% Cashback on Amazon (Lifetime Free)',
@@ -928,7 +932,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Devalued',
       badgeColor: 'amber',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'HDFC Millennia Terms Revision',
       devaluationAlert: '₹50,000 previous quarter spend now mandatory for 1 domestic lounge visit.'
     },
@@ -983,7 +987,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Devalued',
       badgeColor: 'amber',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'HDFC Bank Notice Board',
       devaluationAlert: 'Mandatory ₹50,000 previous quarter spend introduced for lounge access.'
     },
@@ -1038,7 +1042,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'Axis Bank & Kiwi Co-brand Rules'
     },
     bestFor: '100% Free Virtual RuPay Card for GPay / PhonePe Micro-Spends',
@@ -1093,7 +1097,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Devalued',
       badgeColor: 'amber',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'Axis Bank Credit Card Schedule of Charges',
       devaluationAlert: 'Quarterly caps placed on Flipkart/Myntra cashback; lounge access revoked.'
     },
@@ -1147,7 +1151,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'IDFC FIRST Consumer Credit Card Agreement'
     },
     bestFor: 'Zero Lifetime Fee + 10X Points on Monthly Spends > ₹20k',
@@ -1203,7 +1207,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'FD Secured Only',
       badgeColor: 'blue',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'IDFC FIRST Secured Card Policy'
     },
     bestFor: 'International Travel with 0% Forex Markup (No Income Proof Needed)',
@@ -1258,7 +1262,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'SBI Card MITC Schedule'
     },
     bestFor: 'Beginner Online Shoppers + Clear Milestones (Up to ₹4,000 Flight Vouchers)',
@@ -1311,7 +1315,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'SBI Card MITC'
     },
     bestFor: 'Offline Departmental Stores & Supermarket Spends',
@@ -1365,7 +1369,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'IndusInd Legend Product T&C'
     },
     bestFor: 'Low Forex Fee (1.8%) + Monthly Movie BOGO Ticket',
@@ -1420,7 +1424,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'HDFC MoneyBack Agreement'
     },
     bestFor: 'Salaried Beginners (₹20k/mo salary) with Low ₹50k Fee Waiver',
@@ -1476,7 +1480,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Invite Only',
       badgeColor: 'purple',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'HDFC Business Banking Division'
     },
     bestFor: 'Business Owners Paying Advance Tax & Corporate GST Bills',
@@ -1530,7 +1534,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Invite Only',
       badgeColor: 'purple',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'HSBC Premier Schedule'
     },
     bestFor: 'Global Travel with Ultra-Low 0.99% Forex & Unlimited LoungeKey',
@@ -1584,7 +1588,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'AU Small Finance Bank MITC'
     },
     bestFor: 'Generous 16 International Lounges + Low 0.99% Forex Fee',
@@ -1638,7 +1642,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'Standard Chartered Schedule of Charges'
     },
     bestFor: 'Flat 3.33% Reward Rate on Offline Swipes with No Complicated Rules',
@@ -1706,7 +1710,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'Kotak Mahindra Bank White Reserve Card Agreement'
     },
     bestFor: 'High-Spenders Preferring Curated Luxury Vouchers (Taj, Oberoi, Apple, Tumi)',
@@ -1774,7 +1778,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'Kotak White Credit Card MITC'
     },
     bestFor: 'Curated Milestone Vouchers across Apparel, Dining & Weekend Stays',
@@ -1842,7 +1846,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'Kotak Zen Signature Card Guidelines'
     },
     bestFor: 'Mall Shopping, Apparel, Departmental Stores & ₹0-Spend Lounge Access',
@@ -1909,7 +1913,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'Kotak Mojo Platinum Schedule of Charges'
     },
     bestFor: 'Guaranteed ₹0-Spend Airport Lounge Access (8/yr) & General Online Swipes',
@@ -1975,7 +1979,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'Kotak League Platinum Card Rules'
     },
     bestFor: 'Everyday RuPay UPI Scan & Pay with Low Annual Fee Waiver Barrier',
@@ -2041,7 +2045,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'FD Secured Only',
       badgeColor: 'blue',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'Kotak 811 Credit Card Program Document'
     },
     bestFor: 'Students, First-Jobbers & Building CIBIL from Scratch with Zero Credit History',
@@ -2109,7 +2113,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'RBL Bank World Safari MITC Schedule'
     },
     bestFor: 'Frequent International Travellers Wanting Unconditional 0% Forex & Airport Lounges',
@@ -2176,7 +2180,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'Yes Bank Marquee Credit Card Cardholder Agreement'
     },
     bestFor: 'Heavy Online Shoppers & Airport Lounge Guests (8 Free Guest Passes/yr)',
@@ -2243,7 +2247,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'BOB Financial Solutions Eterna Tariff'
     },
     bestFor: 'Unlimited Domestic Airport Lounge Access & 3.75% Dining/Travel Rewards',
@@ -2310,7 +2314,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'AU Small Finance Bank Ixigo Co-branded Rules'
     },
     bestFor: 'Zero Forex Abroad + Frequent Indian Railways & Airport Travellers',
@@ -2376,7 +2380,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'HSBC India Live+ Credit Card Most Important Terms'
     },
     bestFor: '10% Direct Statement Cashback on Food, Dining & Supermarket Groceries',
@@ -2443,7 +2447,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'HDFC Bank Diners Club Black Metal Cardholder Agreement'
     },
     bestFor: 'The Realistic Infinia Alternative (Identical 33% Return with Lower ₹1.75L Salary Requirement)',
@@ -2510,7 +2514,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'Axis Bank Olympus Schedule of Charges'
     },
     bestFor: 'High-Net-Worth International Travellers Seeking Free Guest Passes & Air Miles Arbitrage',
@@ -2577,7 +2581,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'SBI Cards BPCL Octane Terms & Conditions'
     },
     bestFor: 'Undisputed #1 Fuel Card in India (7.25% Value Back on Petrol, Diesel & Bharatgas LPG)',
@@ -2643,7 +2647,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'ICICI Bank Sapphiro Credit Card Agreement'
     },
     bestFor: 'BookMyShow BOGO Movie Tickets (Save up to ₹12k/yr) & Tier-1 College Alumni LTF Program',
@@ -2709,7 +2713,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'American Express India Platinum Card Agreement'
     },
     bestFor: 'Ultra-High-Net-Worth Luxury Travellers Wanting Global Hotel Elite Status & Centurion Lounges',
@@ -2773,7 +2777,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'FPL Technologies / OneCard Schedule of Charges'
     },
     bestFor: 'Zero Annual Fee App-First Metal Card with 1% Low Forex & 5X Category Multipliers',
@@ -2839,7 +2843,7 @@ export const CREDIT_CARDS: CreditCard[] = [
     validityStatus: {
       status: 'Verified Active',
       badgeColor: 'emerald',
-      lastVerifiedDate: 'Nov 2026',
+      lastVerifiedDate: 'Dec 2026',
       mitcRef: 'Axis Bank IndianOil Co-branded Card Rules'
     },
     bestFor: 'Daily Commuters Wanting 4% Return on Petrol + RuPay UPI Merchant Payments',
@@ -3711,28 +3715,64 @@ export const CREDIT_CARDS: CreditCard[] = [
 
 export const DEVALUATION_NEWS = [
   {
+    id: 'dev-dec-1',
+    bank: 'SBI Card',
+    title: '1% "Cliff" Fee on Fuel Spends Above ₹50,000/Month & Transport > ₹30,000',
+    date: 'Effective Dec 1, 2026',
+    impact: 'High',
+    summary: 'Crossing ₹50,000 in monthly fuel spends triggers a 1% + GST fee on the ENTIRE monthly fuel amount (not just the excess). Single transport transactions above ₹30,000 also attract a 1% fee.',
+    affectedCards: ['All SBI Credit Cards']
+  },
+  {
+    id: 'dev-dec-2',
+    bank: 'ICICI Bank',
+    title: 'Complimentary Insurance & INOX Perks Discontinued; Replacement Fee ₹300',
+    date: 'Effective Dec 11–15, 2026',
+    impact: 'High',
+    summary: 'Card & Priority Pass replacement fees hiked to ₹300 + GST (Dec 11). Complimentary air accident insurance, baggage cover, and INOX movie ticket benefits discontinued on select cards (Dec 15). Business card DCC fee hiked to 3.5% (Nov 25).',
+    affectedCards: ['ICICI Coral', 'ICICI Rubyx', 'ICICI Sapphiro', 'ICICI Business Cards']
+  },
+  {
+    id: 'dev-dec-3',
+    bank: 'Axis Bank',
+    title: 'Axis Vistara Co-Branded Cards Officially Discontinued',
+    date: 'Effective Dec 15, 2026',
+    impact: 'High',
+    summary: 'Following the Air India–Vistara merger transition, Axis Vistara, Vistara Signature, and Vistara Infinite cards are discontinued for new spends.',
+    affectedCards: ['Axis Vistara', 'Axis Vistara Signature', 'Axis Vistara Infinite']
+  },
+  {
+    id: 'dev-dec-4',
+    bank: 'HDFC Bank',
+    title: 'Tata Neu Manual NeuCoin Claiming & BizBlack Tax Cap',
+    date: 'Nov 25 – Dec 21, 2026',
+    impact: 'High',
+    summary: 'Auto-credit of NeuCoins ended Nov 25: cardholders must manually claim NeuCoins (min 100) in the Tata Neu app within 12 months. Effective Dec 21, BizBlack Metal tax/GST rewards drop to 4 pts/₹200 and exclude the ₹50k base gate.',
+    affectedCards: ['Tata Neu Infinity', 'Tata Neu Plus', 'HDFC BizBlack Metal']
+  },
+  {
     id: 'dev-1',
     bank: 'HDFC Bank',
-    title: 'Spend Criteria of ₹50,000 introduced for Domestic Lounge Visits',
-    date: 'Recent Update',
+    title: 'Spend Criteria of ₹50,000–₹60,000 for Domestic Lounge Visits',
+    date: 'Verified Dec 2026',
     impact: 'Moderate',
-    summary: 'Cardholders of Regalia Gold and Millennia now must spend ₹50,000 in the previous calendar quarter to unlock 2 lounge passes. Infinia remains exempt.',
+    summary: 'Cardholders of Regalia Gold and Millennia must meet ₹50,000–₹60,000 spend in the previous calendar quarter to unlock complimentary lounge passes. Infinia remains exempt.',
     affectedCards: ['HDFC Regalia Gold', 'HDFC Millennia']
   },
   {
     id: 'dev-2',
     bank: 'ICICI Bank',
-    title: 'Quarterly Lounge Spend Increased to ₹35,000',
-    date: 'Recent Update',
+    title: 'Quarterly Lounge Spend Threshold (₹35,000 – ₹50,000)',
+    date: 'Verified Dec 2026',
     impact: 'High',
-    summary: 'ICICI Coral and Rubyx cardholders require ₹35,000 spend in the previous quarter to unlock 1 lounge visit in the following quarter.',
-    affectedCards: ['ICICI Coral', 'ICICI Rubyx']
+    summary: 'ICICI Coral and Rubyx require ₹35,000+ spend and Sapphiro requires ₹50,000 spend in the previous calendar quarter to unlock complimentary domestic lounge visits.',
+    affectedCards: ['ICICI Coral', 'ICICI Rubyx', 'ICICI Sapphiro']
   },
   {
     id: 'dev-3',
     bank: 'SBI Card',
     title: 'Cashback Card Lounge Discontinuation & Utility Exclusion',
-    date: 'Recent Update',
+    date: 'Verified Dec 2026',
     impact: 'High',
     summary: 'SBI Cashback card completely phased out complimentary domestic lounge visits and removed cashback on telecom & electricity bill payments.',
     affectedCards: ['SBI Cashback Card']
@@ -3741,7 +3781,7 @@ export const DEVALUATION_NEWS = [
     id: 'dev-4',
     bank: 'Axis Bank',
     title: 'Axis Atlas Partner Miles Transfer Caps Introduced',
-    date: 'Recent Update',
+    date: 'Verified Dec 2026',
     impact: 'High',
     summary: 'Axis Bank split airline & hotel partners into Group A and Group B, capping annual miles conversion at 30,000 to 1,50,000 miles per calendar year.',
     affectedCards: ['Axis Atlas']
@@ -3750,7 +3790,7 @@ export const DEVALUATION_NEWS = [
     id: 'dev-5',
     bank: 'IndusInd Bank',
     title: 'Tiger Card Holds Unconditional Lounge Access',
-    date: 'Verified Nov 2026',
+    date: 'Verified Dec 2026',
     impact: 'Positive',
     summary: 'Unlike rivals, IndusInd Tiger continues to offer 8 domestic + 2 international airport lounge visits per year with strictly ₹0 spend condition.',
     affectedCards: ['IndusInd Tiger']

@@ -35,7 +35,7 @@ export const Hero: React.FC<HeroProps> = ({
         <div className="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white border border-blue-200/80 text-blue-900 mb-5 shadow-xs">
           <span className="w-2 h-2 rounded-full bg-blue-600" />
           <span className="text-slate-500">Live Regulatory Audit:</span>
-          <span className="text-blue-700 font-bold">November 2026 Bank Schedules</span>
+          <span className="text-blue-700 font-bold">December 2026 Bank Schedules</span>
         </div>
 
         {/* Hero Title */}
